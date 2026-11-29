@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "0.53.0",
-  "urlApk": "https://github.com/abel-ov1/manantial-app/releases/download/v0.53.0/manantial.apk",
-  "notas": "Nuevo Excel 'Cuentas de la semana' (caja, con filtro Juan/Abel y totales de efectivo y Yape)."
+  "versionCode": 54,
+  "versionName": "0.54.0",
+  "urlApk": "https://github.com/abel-ov1/manantial-app/releases/download/v0.54.0/manantial.apk",
+  "notas": "Excel de la semana igual que la caja, con los gastos al final (también por Juan o Abel)."
 }
