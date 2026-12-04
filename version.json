@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "0.56.0",
-  "urlApk": "https://github.com/abel-ov1/manantial-app/releases/download/v0.56.0/manantial.apk",
-  "notas": "Mani walkie (voz Antonio, mantener apretado), pago repartido por caja y Excel de la semana corregido."
+  "versionCode": 57,
+  "versionName": "0.57.0",
+  "urlApk": "https://github.com/abel-ov1/manantial-app/releases/download/v0.57.0/manantial.apk",
+  "notas": "Mani: botón más rápido, aviso de venta repetida. Aviso de sin internet solo si de verdad no sube."
 }
