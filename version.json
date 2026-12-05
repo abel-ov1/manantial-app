@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "0.58.0",
-  "urlApk": "https://github.com/abel-ov1/manantial-app/releases/download/v0.58.0/manantial.apk",
-  "notas": "Los Yapes ahora llegan desde CobroSeguro."
+  "versionCode": 59,
+  "versionName": "0.59.0",
+  "urlApk": "https://github.com/abel-ov1/manantial-app/releases/download/v0.59.0/manantial.apk",
+  "notas": "Arreglo: vuelven a verse los Yapes en la bandeja."
 }
