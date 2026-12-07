@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "0.63.0",
-  "urlApk": "https://github.com/abel-ov1/manantial-app/releases/download/v0.63.0/manantial.apk",
-  "notas": "Mani habla más rápido, entiende William/Abel, caja de la semana y sabe quién habla. Caja: se ve el pago de deuda vieja aunque pague también lo de hoy."
+  "versionCode": 64,
+  "versionName": "0.64.0",
+  "urlApk": "https://github.com/abel-ov1/manantial-app/releases/download/v0.64.0/manantial.apk",
+  "notas": "Nuevo en Clientes: Ranking por recargas o pedidos, con Excel para abrir o compartir."
 }
