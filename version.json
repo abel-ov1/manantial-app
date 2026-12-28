@@ -1,6 +1,6 @@
 {
-  "versionCode": 71,
-  "versionName": "0.71.0",
-  "urlApk": "https://github.com/abel-ov1/manantial-app/releases/download/v0.71.0/manantial.apk",
-  "notas": "Navidad: ahora se ve cuántos regalos quedan y cuántos ya diste."
+  "versionCode": 72,
+  "versionName": "0.72.0",
+  "urlApk": "https://github.com/abel-ov1/manantial-app/releases/download/v0.72.0/manantial.apk",
+  "notas": "Planta: recargas que traje aparte, recado al final del mensaje y copiar el mensaje de un pago."
 }
